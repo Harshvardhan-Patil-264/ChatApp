@@ -1,0 +1,14 @@
+com\chatapp\api\controller\AuthController.class
+com\chatapp\api\controller\PublicKeyController.class
+com\chatapp\api\controller\ChatMessage.class
+com\chatapp\api\config\WebSocketConfig.class
+com\chatapp\api\repository\UserPublicKeyRepository.class
+com\chatapp\api\repository\UserRepository.class
+com\chatapp\api\model\User.class
+com\chatapp\api\controller\ChatController.class
+com\chatapp\api\config\SecurityConfig.class
+com\chatapp\api\config\CorsConfig.class
+com\chatapp\api\controller\HealthController.class
+com\chatapp\api\service\TotpService.class
+com\chatapp\api\model\UserPublicKey.class
+com\chatapp\api\ApiApplication.class
